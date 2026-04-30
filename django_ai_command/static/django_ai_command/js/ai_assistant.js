@@ -1,6 +1,8 @@
 (function () {
   "use strict";
 
+  document.addEventListener("DOMContentLoaded", function () {
+
   const floatBtn  = document.getElementById("ai-float-btn");
   const overlay   = document.getElementById("ai-modal-overlay");
   const closeBtn  = document.getElementById("ai-modal-close");
@@ -141,4 +143,5 @@
       sendBtn.click();
     }
   });
+  });  // end DOMContentLoaded
 })();
