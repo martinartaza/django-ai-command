@@ -1,0 +1,5 @@
+include README.md
+include LICENSE
+recursive-include django_ai_command/templates *.html
+recursive-include django_ai_command/static *.css *.js
+recursive-include docs *.png *.jpg *.gif *.svg
